@@ -1,24 +1,27 @@
 {
   "schemaVersion": 1,
-  "revision": 4,
+  "revision": 5,
   "harnesses": {
     "codex": {
       "releases": [
         { "version": "0.155.0", "daemon": [{ "min": "0.1.15", "maxExclusive": "0.2.0" }] },
         { "version": "0.161.0", "daemon": [{ "min": "0.1.47", "maxExclusive": "0.2.0" }] },
-        { "version": "0.177.4", "daemon": [{ "min": "0.1.61", "maxExclusive": "0.1.63" }] }
+        { "version": "0.177.4", "daemon": [{ "min": "0.1.61", "maxExclusive": "0.1.64" }] },
+        { "version": "0.179.0", "daemon": [{ "min": "0.1.63", "maxExclusive": "0.1.64" }] }
       ]
     },
     "claude-code": {
       "releases": [
         { "version": "2.1.246", "daemon": [{ "min": "0.1.15", "maxExclusive": "0.2.0" }] },
-        { "version": "2.1.293", "daemon": [{ "min": "0.1.47", "maxExclusive": "0.2.0" }] }
+        { "version": "2.1.293", "daemon": [{ "min": "0.1.47", "maxExclusive": "0.2.0" }] },
+        { "version": "2.1.355", "daemon": [{ "min": "0.1.63", "maxExclusive": "0.1.64" }] }
       ]
     },
     "grok": {
       "releases": [
         { "version": "1.0.5", "daemon": [{ "min": "0.1.15", "maxExclusive": "0.2.0" }] },
-        { "version": "1.0.50", "daemon": [{ "min": "0.1.60", "maxExclusive": "0.2.0" }] }
+        { "version": "1.0.50", "daemon": [{ "min": "0.1.60", "maxExclusive": "0.2.0" }] },
+        { "version": "1.0.116", "daemon": [{ "min": "0.1.63", "maxExclusive": "0.1.64" }] }
       ]
     },
     "cursor": {
@@ -28,12 +31,14 @@
     },
     "antigravity": {
       "releases": [
-        { "version": "1.4.3", "daemon": [{ "min": "0.1.60", "maxExclusive": "0.2.0" }] }
+        { "version": "1.4.3", "daemon": [{ "min": "0.1.60", "maxExclusive": "0.2.0" }] },
+        { "version": "1.6.2", "daemon": [{ "min": "0.1.63", "maxExclusive": "0.1.64" }] }
       ]
     },
     "opencode": {
       "releases": [
-        { "version": "1.18.19", "daemon": [{ "min": "0.1.15", "maxExclusive": "0.2.0" }] }
+        { "version": "1.18.19", "daemon": [{ "min": "0.1.15", "maxExclusive": "0.2.0" }] },
+        { "version": "2.6.7", "daemon": [{ "min": "0.1.63", "maxExclusive": "0.1.64" }] }
       ]
     }
   }
