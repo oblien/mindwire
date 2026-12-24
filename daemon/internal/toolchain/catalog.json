@@ -1,44 +1,73 @@
 {
   "schemaVersion": 1,
-  "revision": 5,
+  "revision": 6,
   "harnesses": {
     "codex": {
       "releases": [
         { "version": "0.155.0", "daemon": [{ "min": "0.1.15", "maxExclusive": "0.2.0" }] },
         { "version": "0.161.0", "daemon": [{ "min": "0.1.47", "maxExclusive": "0.2.0" }] },
-        { "version": "0.177.4", "daemon": [{ "min": "0.1.61", "maxExclusive": "0.1.64" }] },
-        { "version": "0.179.0", "daemon": [{ "min": "0.1.63", "maxExclusive": "0.1.64" }] }
+        { "version": "0.177.4", "daemon": [{ "min": "0.1.61", "maxExclusive": "0.1.65" }] },
+        { "version": "0.179.0", "daemon": [{ "min": "0.1.63", "maxExclusive": "0.1.65" }] },
+        { "version": "0.180.0", "daemon": [{ "min": "0.1.63", "maxExclusive": "0.1.65" }] }
+      ],
+      "excluded": [
+        { "min": "0.161.0", "maxExclusive": "0.161.1-0", "daemon": [{ "min": "0.1.15", "maxExclusive": "0.1.47" }], "reason": "CLI 0.161.0 requires Mindwire 0.1.47 or later." },
+        { "min": "0.177.4", "maxExclusive": "0.177.5-0", "daemon": [{ "min": "0.1.15", "maxExclusive": "0.1.61" }], "reason": "CLI 0.177.4 requires Mindwire 0.1.61 or later." },
+        { "min": "0.179.0", "maxExclusive": "0.179.1-0", "daemon": [{ "min": "0.1.15", "maxExclusive": "0.1.63" }], "reason": "CLI 0.179.0 requires Mindwire 0.1.63 or later." },
+        { "min": "0.180.0", "maxExclusive": "0.180.1-0", "daemon": [{ "min": "0.1.15", "maxExclusive": "0.1.63" }], "reason": "CLI 0.180.0 requires Mindwire 0.1.63 or later." }
       ]
     },
     "claude-code": {
       "releases": [
         { "version": "2.1.246", "daemon": [{ "min": "0.1.15", "maxExclusive": "0.2.0" }] },
         { "version": "2.1.293", "daemon": [{ "min": "0.1.47", "maxExclusive": "0.2.0" }] },
-        { "version": "2.1.355", "daemon": [{ "min": "0.1.63", "maxExclusive": "0.1.64" }] }
+        { "version": "2.1.355", "daemon": [{ "min": "0.1.63", "maxExclusive": "0.1.65" }] },
+        { "version": "2.1.358", "daemon": [{ "min": "0.1.63", "maxExclusive": "0.1.65" }] }
+      ],
+      "excluded": [
+        { "min": "2.1.293", "maxExclusive": "2.1.294-0", "daemon": [{ "min": "0.1.15", "maxExclusive": "0.1.47" }], "reason": "CLI 2.1.293 requires Mindwire 0.1.47 or later." },
+        { "min": "2.1.355", "maxExclusive": "2.1.356-0", "daemon": [{ "min": "0.1.15", "maxExclusive": "0.1.63" }], "reason": "CLI 2.1.355 requires Mindwire 0.1.63 or later." },
+        { "min": "2.1.358", "maxExclusive": "2.1.359-0", "daemon": [{ "min": "0.1.15", "maxExclusive": "0.1.63" }], "reason": "CLI 2.1.358 requires Mindwire 0.1.63 or later." }
       ]
     },
     "grok": {
       "releases": [
         { "version": "1.0.5", "daemon": [{ "min": "0.1.15", "maxExclusive": "0.2.0" }] },
         { "version": "1.0.50", "daemon": [{ "min": "0.1.60", "maxExclusive": "0.2.0" }] },
-        { "version": "1.0.116", "daemon": [{ "min": "0.1.63", "maxExclusive": "0.1.64" }] }
+        { "version": "1.0.116", "daemon": [{ "min": "0.1.63", "maxExclusive": "0.1.65" }] }
+      ],
+      "excluded": [
+        { "min": "1.0.50", "maxExclusive": "1.0.51-0", "daemon": [{ "min": "0.1.15", "maxExclusive": "0.1.60" }], "reason": "CLI 1.0.50 requires Mindwire 0.1.60 or later." },
+        { "min": "1.0.116", "maxExclusive": "1.0.117-0", "daemon": [{ "min": "0.1.15", "maxExclusive": "0.1.63" }], "reason": "CLI 1.0.116 requires Mindwire 0.1.63 or later." }
       ]
     },
     "cursor": {
       "releases": [
-        { "version": "2026.10.22-27dcf5f", "daemon": [{ "min": "0.1.60", "maxExclusive": "0.2.0" }] }
+        { "version": "2026.10.22-27dcf5f", "daemon": [{ "min": "0.1.60", "maxExclusive": "0.2.0" }] },
+        { "version": "2026.12.23-045d656", "daemon": [{ "min": "0.1.64", "maxExclusive": "0.1.65" }] }
+      ],
+      "excluded": [
+        { "min": "2026.12.23-045d656", "maxExclusive": "2026.12.23-045d656.0", "daemon": [{ "min": "0.1.60", "maxExclusive": "0.1.64" }], "reason": "CLI 2026.12.23-045d656 requires Mindwire 0.1.64 or later." }
       ]
     },
     "antigravity": {
       "releases": [
         { "version": "1.4.3", "daemon": [{ "min": "0.1.60", "maxExclusive": "0.2.0" }] },
-        { "version": "1.6.2", "daemon": [{ "min": "0.1.63", "maxExclusive": "0.1.64" }] }
+        { "version": "1.6.2", "daemon": [{ "min": "0.1.63", "maxExclusive": "0.1.65" }] },
+        { "version": "1.6.4", "daemon": [{ "min": "0.1.64", "maxExclusive": "0.1.65" }] }
+      ],
+      "excluded": [
+        { "min": "1.6.2", "maxExclusive": "1.6.3-0", "daemon": [{ "min": "0.1.60", "maxExclusive": "0.1.63" }], "reason": "CLI 1.6.2 requires Mindwire 0.1.63 or later." },
+        { "min": "1.6.4", "maxExclusive": "1.6.5-0", "daemon": [{ "min": "0.1.60", "maxExclusive": "0.1.64" }], "reason": "CLI 1.6.4 requires Mindwire 0.1.64 or later." }
       ]
     },
     "opencode": {
       "releases": [
         { "version": "1.18.19", "daemon": [{ "min": "0.1.15", "maxExclusive": "0.2.0" }] },
-        { "version": "2.6.7", "daemon": [{ "min": "0.1.63", "maxExclusive": "0.1.64" }] }
+        { "version": "2.6.7", "daemon": [{ "min": "0.1.63", "maxExclusive": "0.1.65" }] }
+      ],
+      "excluded": [
+        { "min": "2.6.7", "maxExclusive": "2.6.8-0", "daemon": [{ "min": "0.1.15", "maxExclusive": "0.1.63" }], "reason": "CLI 2.6.7 requires Mindwire 0.1.63 or later." }
       ]
     }
   }
